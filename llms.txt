@@ -6,17 +6,17 @@ Based at Unit 1, New Mill Cross Road, Idle, Bradford, BD10 9RT, we also buy cars
 
 ## Key pages
 
-- [Home](https://www.egsmotors.co.uk/): current stock overview, latest arrivals and highlights
-- [Stock](https://www.egsmotors.co.uk/stock.php): filter used cars by make, model, body type, fuel, price and mileage
-- [Sell your car](https://www.egsmotors.co.uk/sell-your-car.php): sell or part-exchange your car
-- [Warranty](https://www.egsmotors.co.uk/warranty.php): what cover comes with the car, confirmed before you buy
-- [Reviews](https://www.egsmotors.co.uk/reviews.php): verified customer reviews
-- [About us](https://www.egsmotors.co.uk/about-us.php): independent dealer serving Bradford, West Yorkshire
-- [Contact](https://www.egsmotors.co.uk/contact.php): call 01274 613551 or visit our Bradford showroom
-- [FAQ](https://www.egsmotors.co.uk/faq.php): buying, warranty and part exchange questions
-- [Buyers guide](https://www.egsmotors.co.uk/buyers-guide.php): step-by-step used car buying advice
-- [Privacy policy](https://www.egsmotors.co.uk/privacy.php)
-- [Complaints policy](https://www.egsmotors.co.uk/complaints-policy.php)
+- [Home](https://dealersales.github.io/egsmotors-preview/index.html): current stock overview, latest arrivals and highlights
+- [Stock](https://dealersales.github.io/egsmotors-preview/stock.html): filter used cars by make, model, body type, fuel, price and mileage
+- [Sell your car](https://dealersales.github.io/egsmotors-preview/sell-your-car.html): sell or part-exchange your car
+- [Warranty](https://dealersales.github.io/egsmotors-preview/warranty.html): what cover comes with the car, confirmed before you buy
+- [Reviews](https://dealersales.github.io/egsmotors-preview/reviews.html): verified customer reviews
+- [About us](https://dealersales.github.io/egsmotors-preview/about-us.html): independent dealer serving Bradford, West Yorkshire
+- [Contact](https://dealersales.github.io/egsmotors-preview/contact.html): call 01274 613551 or visit our Bradford showroom
+- [FAQ](https://dealersales.github.io/egsmotors-preview/faq.html): buying, warranty and part exchange questions
+- [Buyers guide](https://dealersales.github.io/egsmotors-preview/buyers-guide.html): step-by-step used car buying advice
+- [Privacy policy](https://dealersales.github.io/egsmotors-preview/privacy.html)
+- [Complaints policy](https://dealersales.github.io/egsmotors-preview/complaints-policy.html)
 
 ## Company details
 
