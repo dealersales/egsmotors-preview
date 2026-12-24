@@ -9,6 +9,7 @@ Based at Unit 1, New Mill Cross Road, Idle, Bradford, BD10 9RT, we also buy cars
 - [Home](https://dealersales.github.io/egsmotors-preview/index.html): current stock overview, latest arrivals and highlights
 - [Stock](https://dealersales.github.io/egsmotors-preview/stock.html): filter used cars by make, model, body type, fuel, price and mileage
 - [Sell your car](https://dealersales.github.io/egsmotors-preview/sell-your-car.html): sell or part-exchange your car
+- [Servicing & MOT](https://dealersales.github.io/egsmotors-preview/servicing.html): car servicing, MOT testing, diagnostics and repairs, bookable online or by phone
 - [Warranty](https://dealersales.github.io/egsmotors-preview/warranty.html): what cover comes with the car, confirmed before you buy
 - [Reviews](https://dealersales.github.io/egsmotors-preview/reviews.html): verified customer reviews
 - [About us](https://dealersales.github.io/egsmotors-preview/about-us.html): independent dealer serving Bradford, West Yorkshire
