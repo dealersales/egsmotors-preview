@@ -1272,7 +1272,7 @@ body.scrolled .pl-head {
 .pl-search-note a:before { content: "·"; margin-right: .45rem; color: rgba(255,255,255,.35); text-decoration: none; }
 
 /* --- Pulse: stock listing head ------------------------------------------- */
-.pl-listhead { padding: 3rem 0 2rem; border-bottom: 1px solid var(--pl-line-strong); margin-bottom: 2rem; }
+.pl-listhead { padding-top: 3rem; padding-bottom: 2rem; border-bottom: 1px solid var(--pl-line-strong); margin-bottom: 2rem; }
 .pl-listhead .pl-muted { margin-bottom: 0; }
 #stocklist { background: var(--pl-ink); padding-top: 0 !important; }
 #stocklist .btn-outline-secondary { color: rgba(255,255,255,.75) !important; border-color: var(--pl-line-strong) !important; }
