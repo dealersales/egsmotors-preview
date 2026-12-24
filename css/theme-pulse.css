@@ -1431,10 +1431,10 @@ input[type="text"], input[type="email"], input[type="tel"], input[type="number"]
 .pl-head-wa {
     display: inline-flex; align-items: center; justify-content: center;
     width: 44px; height: 44px; border-radius: 8px;
-    background: rgba(255,255,255,.07); border: 1.5px solid rgba(255,255,255,.14);
+    background: #25D366; border: 1.5px solid #25D366;
     color: #fff; font-size: 1.15rem; text-decoration: none;
 }
-.pl-head-wa:hover, .pl-head-wa:focus { background: #25D366; border-color: #25D366; color: #06331b; }
+.pl-head-wa:hover, .pl-head-wa:focus { background: #1ebe5b; border-color: #1ebe5b; color: #fff; }
 .pl-burger {
     width: 44px; height: 44px; border-radius: 8px; border: 1.5px solid rgba(255,255,255,.16);
     background: rgba(255,255,255,.06); display: inline-flex; flex-direction: column;
