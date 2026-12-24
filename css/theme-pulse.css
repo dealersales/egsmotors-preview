@@ -2323,3 +2323,7 @@ body.Page .bg-white a, body.Page .bg-light a, body.Page .text-bg-primary-l a { c
     .pl-bookband-inner { grid-template-columns: 1fr; }
     .pl-bookband-badge img { width: 88px; }
 }
+
+/* Stock filter sheet (mobile offcanvas): match the pulse Reset button */
+#offcanvasSearch .reset-btn { background: transparent !important; border: 1px solid var(--pl-line-strong) !important; color: rgba(255,255,255,.8) !important; }
+#offcanvasSearch .reset-btn:hover { border-color: var(--pl-blue) !important; color: #fff !important; }
